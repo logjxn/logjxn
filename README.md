@@ -22,7 +22,7 @@ I started out leaning heavily towards security, but over time realized I enjoy w
 | repo | what it does |
 |---|---|
 | [**az-suite**](https://github.com/logjxn/az-suite) | Hands-on Azure administration labs covering identity, networking, compute, and automation. |
-| [**isox**](https://github.com/logjxn/ISOx) | Linux `.iso` downloader and verifier supporting 24 distributions, on PyPI, with a full test suite. |
+| [**isox**](https://github.com/logjxn/ISOx) | Linux `.iso` downloader and verifier supporting 24 distributions, on PyPI. |
 | [**sb-audit**](https://github.com/logjxn/sb-audit) | Windows boot posture auditing. |
 
 ### `>_ cat now.txt`
