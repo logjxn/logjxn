@@ -4,9 +4,9 @@
 
 ### `>_ whoami`
 
-I'm Log. Over time I've found building, maintaining, and learning to be at the top of my interests. I like to mess with and learn a wide array of technologies, and I've found it hard to limit myself into one specific area. Because of that, I've been pursuing a career in general IT with a deeper focus into system administration and cloud technologies.
+Over time I've found building, maintaining, and learning to be at the top of my interests. I like to mess with and learn a wide array of technologies, and I've found it hard to limit myself into one specific area. Because of that, I've been pursuing a career in IT as a whole, with a deeper focus into system administration and cloud technologies.
 
-In my experience, IT is equally a people-based field as it is a technical one. I spend a lot of time not only learning systems and tools, but aiming to apply them and explain them to non-technical users as well. That's led me to build a couple tools that I aim to capture that same vision I have about the field. I hope my projects can reflect that.
+In my experience, IT is equally a people-oriented field as it is a technical one. I spend a lot of time not only learning systems and tools, but aiming to apply them and explain them to non-technical users as well. That's led me to build a couple tools that aim to capture that same vision. I believe my projects reflect that mindset.
 
 ### `>_ ls ~/interests`
 
