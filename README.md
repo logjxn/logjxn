@@ -22,7 +22,7 @@ Along the way, I've also come to appreciate how important automation is to every
 |---|---|
 | [**az-suite**](https://github.com/logjxn/az-suite) | Hands-on Azure administration labs covering identity, networking, compute, and automation. |
 | [**isox**](https://github.com/logjxn/ISOx) | Linux ISO downloader and verifier supporting 24 distributions, on PyPI. |
-| [**sb-audit**](https://github.com/logjxn/sb-audit) | Windows boot posture auditing. |
+| [**sb-audit**](https://github.com/logjxn/sb-audit) | Helps users evaluate and set-up Secure Boot and TPMs. Built in PowerShell and Python. |
 
 ### `>_ cat now.txt`
 
