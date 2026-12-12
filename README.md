@@ -9,12 +9,12 @@ Over time I've found building, maintaining, and learning to be at the top of my 
 In my experience, IT is equally a people-oriented field as it is a technical one. I spend a lot of time not only learning systems and tools, but aiming to apply them and explain them to non-technical users as well. That's led me to build a couple tools that aim to capture that same vision. I believe my projects reflect that mindset.
 
 ### `>_ ls ~/interests`
+ 
+I like the bigger picture of things, if that makes sense. It's one thing to learn one specific tool, but it's another to use a lot of smaller tools, and watch them come together in a high functioning system. 
 
-Things I've picked up so far across a few diff areas
-- Cloud & Identity: Microsoft Azure, cloud administration, identity management, and networking
-- Systems & Infrastructure: Linux, Windows Server, virtualization, and system administration.
-- Automation & Scripting: Python, PowerShell, and Bash for scripting and automating everyday tasks.
-- Security: Endpoint security, system hardening, and identity and access management (IAM).
+In doing so, I enjoy going very deep on each area. Every tool, computer, operating system, cloud platform, feels like its own little world for me to learn, and I've always been grateful for that curiosity. 
+
+Along the way, I've also come to appreciate how important automation is to everyday work. That interest has led me to create tools and scripts that take care of repetitive tasks and earn me a little extra time back.
 
 ### `>_ ls ~/projects`
 
