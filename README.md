@@ -10,9 +10,9 @@ In my experience, IT is equally a people-oriented field as it is a technical one
 
 ### `>_ ls ~/interests`
  
-I like the bigger picture of things, if that makes sense. It's one thing to learn one specific tool, but it's another to use a lot of smaller tools, and watch them come together in a high functioning system. 
+I like the bigger picture of things, if that makes sense. It's one thing to learn one specific tool, but it's another to use a lot of smaller tools, and watch them come together in a high-functioning system. 
 
-In doing so, I enjoy going very deep on each area. Every tool, computer, operating system, cloud platform, feels like its own little world for me to learn, and I've always been grateful for that curiosity. 
+In doing so, I enjoy going very deep on each area. Every tool, network, operating system, cloud platform feels like its own little world for me to learn, and I've always been grateful for that curiosity. 
 
 Along the way, I've also come to appreciate how important automation is to everyday work. That interest has led me to create tools and scripts that take care of repetitive tasks and earn me a little extra time back.
 
@@ -22,7 +22,7 @@ Along the way, I've also come to appreciate how important automation is to every
 |---|---|
 | [**az-suite**](https://github.com/logjxn/az-suite) | Hands-on Azure administration labs covering identity, networking, compute, and automation. |
 | [**isox**](https://github.com/logjxn/ISOx) | Linux ISO downloader and verifier supporting 24 distributions, on PyPI. |
-| [**sb-audit**](https://github.com/logjxn/sb-audit) | Helps users evaluate and set-up Secure Boot and TPMs. Built in PowerShell and Python. |
+| [**sb-audit**](https://github.com/logjxn/sb-audit) | Helps users evaluate and set up Secure Boot and TPMs. Built in PowerShell and Python. |
 
 ### `>_ cat now.txt`
 
